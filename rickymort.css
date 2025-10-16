@@ -1,0 +1,125 @@
+body{
+    font-family: arial,sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #078656;
+}
+
+header{
+    
+    padding:20px ;
+    display: flex ;
+    flex-direction: row ;
+    justify-content: space-between ;
+     background-color: #55a888;
+    
+}
+
+.container-logo{
+    height:50px ;
+    width: 50px;
+}
+
+.container-logo img{
+    height:100% ;
+    width: 100%;
+    object-fit: contain;
+    border-radius: 30px;
+}
+
+.shadow{
+    box-shadow: 0 4px 8px rgb(34, 34, 34);
+}
+
+.main-container{
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.main-container h1{
+margin-top: 40px;
+color: #e0e6f1;
+}
+
+
+.main-container p{
+margin-top: 40px;
+color: #bfcce2;
+}
+
+.main-container span{
+margin-top: 40px;
+color: #e4eaf5;
+}
+
+.search{
+   margin-top: 40px;
+   display: flex;
+   justify-content: start;
+   align-items: center;
+   flex-direction: column;
+}
+
+.search input{
+    height: 30px; ;
+    width: 500px ;
+    border-radius: 15px; 
+}
+
+
+.search button{
+    height: 30px;
+    width: 100px;
+    border-radius: 15px;
+    margin-top: 20px;
+    background-color: #0c4237;
+    border: none;
+    cursor: pointer;
+}
+
+.person{
+ display: flex;
+  flex-wrap: wrap; 
+  gap: 10px;
+  justify-content: center;
+}
+
+.person img{
+ display: block;
+ margin-top: 20px;
+ 
+}
+
+.Dark-Mode {
+    background-color: black;
+    color: white;
+}
+
+.Dark-Mode header {
+    background-color: black;
+}
+
+.Dark-Mode .main-container {
+    background-color: black;
+}
+
+
+
+
+button {
+  background-color: #16c783c9;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 24px;
+  font-size: 16px;
+}
+
+.Dark-Mode button {
+  background-color: #252525;
+  color: #ffffff;
+  border: 1px solid #666;
+}
